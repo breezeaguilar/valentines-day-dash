@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <h1>IE VALENTINE'S DAY DASH</h1>
+
+    <div class="valentineGame">
+        <div class="score hide"></div>
+
+        <div class="startScreen" id="startScreen">
+            <p>
+                Avoid obstacles and collect five hearts to help me get to Riverside for V-Day!<br/>
+                Use arrow keys or buttons to move up and down<br/>
+                Click anywhere to start
+            </p>
+        </div>
+
+        <div class="winScreen" id="winScreen">
+            <p>
+                Thanks for getting me to Riverside safely!<br/>
+                I would make that drive 1000 more times to see you<br/>
+                Happy Valentine's Day<br/>
+                I love you
+            </p>
+        </div>
+
+        <div class="loseScreen" id="loseScreen">
+            <p>
+                Cookies...
+                Click anywhere to try again
+            </p>
+        </div>
+
+        <div class="gameArea"></div>
+        <div class="score">
+            <p>Hearts Collected: <span id="score-container"></span></p>
+        </div>
+        <div class="flex">
+            <button class="button-size down-btn" onclick="down()">
+                <img src="assets/buttonDown.png" alt="Down">
+            </button>
+
+            <button class="button-size up-btn" onclick="up()">
+                <img src="assets/buttonUp.png" alt="Up">
+            </button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,237 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+  font-size: 50px;
+  color: white;
+}
+
+body {
+    text-align: center;
+    font-family: 'Pixelify Sans', monospace;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color: #111;
+    overflow-y: hidden;
+}
+
+.valentineGame {
+    max-width: 500px;
+    width: 95vw;
+    margin: 0 auto;
+}
+
+.gameArea {
+    width: 100%;
+    height: 70vh;
+    max-height: 500px;
+    background: url('assets/road.png');
+    position: relative;
+    overflow: visible;
+}
+
+/* SCREENS */
+.startScreen {
+    width: 50vw;
+    position: absolute;
+    background-color: #bd4882;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    z-index: 1;
+    text-align: center;
+    border: 5px solid white;
+    padding: 15px;
+    margin: auto;
+    cursor: pointer;
+    letter-spacing: 5;
+    word-spacing: 3;
+    line-height: 30px;
+    font-size: large;
+}
+
+.loseScreen {
+    width: 50vw;
+    position: absolute;
+    background-color: #bd4882;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    z-index: 1;
+    text-align: center;
+    border: 5px solid white;
+    padding: 15px;
+    margin: auto;
+    cursor: pointer;
+    letter-spacing: 5;
+    word-spacing: 3;
+    line-height: 30px;
+    font-size: large;
+}
+
+.winScreen {
+    width: 50vw;
+    position: absolute;
+    background-color: #bd4882;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    z-index: 1;
+    text-align: center;
+    border: 5px solid white;
+    padding: 15px;
+    margin: auto;
+    cursor: pointer;
+    letter-spacing: 5;
+    word-spacing: 3;
+    line-height: 30px;
+    font-size: large;
+}
+.hide {
+    display: none;
+}
+
+/* ASSETS */
+
+/* .car {
+    width: 40px;
+    height: 70px;
+    background-image: url("assets/player.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 50%;
+    bottom: 120px;
+} */
+.car {
+    width: 6vw;
+    height: 9vh;
+    background-image: url("assets/player.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 10%;
+    top: 43%;
+    transform: translateX(-50%);
+    z-index: 10;
+}
+.donkey {
+    width: 4vw;
+    height: 7vh;
+    background-image: url("assets/donkey.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+}
+.heart {
+    width: 3vw;
+    height: 3vw;
+    background-image: url("assets/heart.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+}
+.enemyCar1 {
+    width: 6vw;
+    height: 9vh;
+    background-image: url("assets/car1.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 50%;
+    bottom: 120px;
+}
+.enemyCar2 {
+    width: 6vw;
+    height: 9vh;
+    background-image: url("assets/car2.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 50%;
+    bottom: 120px;
+}
+.enemyCar3 {
+    width: 6vw;
+    height: 9vh;
+    background-image: url("assets/car3.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 50%;
+    bottom: 120px;
+}
+.ladder {
+    width: 4vw;
+    height: 8vh;
+    background-image: url("assets/ladder.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: absolute;
+}
+.score {
+    text-align: left;
+    font-family: 'Pixelify Sans', monospace;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    color: white;
+    font-size: 20px;
+}
+/* RESIZING */
+.button {
+    width: 100%;
+    height: 20vh;
+    background-color: transparent;
+}
+.flex {
+    display: flex;
+    align-content: center;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-direction: row;
+}
+.button-size {
+    max-width: 200vh;
+    height: auto;
+    display: block;
+    padding: 0px;
+    background-color: transparent;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+.down-btn:active img {
+  content: url("assets/buttonDownPress.png");
+}
+
+.up-btn:active img {
+  content: url("assets/buttonUpPress.png");
+}
+.down-btn.pressed img {
+  content: url("assets/buttonDownPress.png");
+}
+
+.up-btn.pressed img {
+  content: url("assets/buttonUpPress.png");
+}
